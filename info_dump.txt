@@ -1,0 +1,70 @@
+─ CPU
+  └── AMD Ryzen 5 2600 Six-Core Processor            
+      ├── Cores: 6
+      ├── Threads: 12
+      ├── SSE: SSE4.2
+      └── SSSE3: Supported
+
+─ Motherboard
+  ├── Model: TUF B450-PLUS GAMING
+  └── Manufacturer: ASUSTeK COMPUTER INC.
+
+─ GPU
+  └── Radeon RX 570 Series
+      ├── Device ID: 0x67DF
+      ├── Vendor: 0x1002
+      ├── PCI Path: PciRoot(0x0)/Pci(0x3,0x1)/Pci(0x0,0x0)
+      ├── ACPI Path: \_SB.PCI0.GPP8.X161
+      └── Codename: Polaris 10
+
+─ Memory
+  ├── IRX3000D464L16S/8G (Part-Number)
+  │   ├── Type: DDR4
+  │   ├── Slot
+  │   │   ├── Bank: BANK 0
+  │   │   └── Channel: DIMM_A1
+  │   ├── Frequency (MHz): 2666 MHz
+  │   ├── Manufacturer: Undefined
+  │   └── Capacity: 8192MB
+  └── IRX3200D464L16S/8G (Part-Number)
+      ├── Type: DDR4
+      ├── Slot
+      │   ├── Bank: BANK 2
+      │   └── Channel: DIMM_B1
+      ├── Frequency (MHz): 2666 MHz
+      ├── Manufacturer: Undefined
+      └── Capacity: 8192MB
+
+─ Network
+  ├── Unknown Network Controller
+  │   ├── Device ID: 0xA812
+  │   └── Vendor: 0x7392
+  └── RTL8111/8168/8411 PCI Express Gigabit Ethernet Controller
+      ├── Device ID: 0x8168
+      ├── Vendor: 0x10EC
+      ├── PCI Path: PciRoot(0x0)/Pci(0x1,0x3)/Pci(0x0,0x2)/Pci(0x0,0x0)/Pci(0x0,0x0)
+      └── ACPI Path: \_SB.PCI0.GPP2.PT02.PT20.RLAN
+
+─ Audio
+  ├── RV635 HDMI Audio [Radeon HD 3650/3730/3750]
+  │   ├── Device ID: 0xAA01
+  │   └── Vendor: 0x1002
+  └── Realtek ALC887
+      ├── Device ID: 0x0887
+      └── Vendor: 0x10EC
+
+─ Input
+  └── USB-устройство ввода (USB)
+      ├── Product ID: 0x1603
+      └── Vendor ID: 0x04D9
+
+─ Storage
+  ├── Samsung SSD 970 EVO Plus 500GB
+  │   ├── Type: NVMe
+  │   ├── Connector: PCI Express
+  │   └── Location: Internal
+  └── WDC WD2500AAKX-75U6AA0
+      ├── Type: Hard Disk Drive (HDD)
+      ├── Connector: Serial ATA (SATA)
+      └── Location: Internal
+
